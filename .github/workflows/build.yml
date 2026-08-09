@@ -40,12 +40,12 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           shared-key: build
-      - uses: Jimver/cuda-toolkit@v0.2.35
+      - uses: Jimver/cuda-toolkit@v0.2.36
         if: startsWith(matrix.os, 'ubuntu')
         with:
           cuda: '13.0.0'
           log-file-suffix: '${{ matrix.os }}.txt'
-      - uses: Jimver/cuda-toolkit@v0.2.35
+      - uses: Jimver/cuda-toolkit@v0.2.36
         if: startsWith(matrix.os, 'windows')
         with:
           cuda: '13.0.0'

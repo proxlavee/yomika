@@ -28,7 +28,7 @@ jobs:
           shared-key: build
 
       - name: Install CUDA Toolkit
-        uses: Jimver/cuda-toolkit@v0.2.35
+        uses: Jimver/cuda-toolkit@v0.2.36
         with:
           cuda: '13.0.0'
           method: 'network'
